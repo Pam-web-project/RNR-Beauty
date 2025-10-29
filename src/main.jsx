@@ -1,0 +1,22 @@
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App.jsx";
+import { RouterProvider } from "react-router-dom";
+import route from "./Routes/route.jsx";
+import { CartProvider } from "./context/CartContext.jsx";
+//import store from "./redux/store.js";
+import { Provider } from "react-redux";
+import store from "./redux/store.js";
+
+createRoot(document.getElementById("root")).render(
+  //
+
+  <Provider store={store}>
+    <CartProvider>
+      <RouterProvider router={route} />
+    </CartProvider>
+  </Provider>
+  // <Provider store={store}>
+  //   <App />
+  // </Provider>
+);

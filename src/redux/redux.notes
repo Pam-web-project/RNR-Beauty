@@ -1,0 +1,60 @@
+1. What is Redux Toolkit?
+
+Redux Toolkit (RTK) is the official, recommended way to write Redux logic.
+
+It simplifies Redux code by reducing boilerplate and providing utilities.
+
+RTK helps you write Redux code faster and with fewer mistakes.
+
+2. Why Use Redux Toolkit?
+Plain Redux involves a lot of setup and repetitive code.
+
+RTK:
+
+Comes with configureStore that sets up the store with good defaults.
+
+Uses createSlice to automatically generate action creators and reducers.
+
+Provides createAsyncThunk to handle async logic like API calls easily.
+
+3. Core Concepts and APIs
+a) Store
+
+The store holds the entire state of your app.
+
+In RTK, you create the store using configureStore().
+
+b) Slice
+A slice is a piece of the Redux state + reducers + actions bundled together.
+
+Created using createSlice().
+
+c) Actions and Reducers
+Actions are messages to update the state.
+
+RTK automatically generates action creators for the reducers you define.
+
+Reducers specify how state changes in response to actions
+
+d) Dispatch and useSelector
+Dispatch sends actions to update the store.
+
+useSelector reads data from the store in React components.
+
+
+5. Benefits of Redux Toolkit
+Less boilerplate code.
+
+Simplified and consistent Redux logic.
+
+Built-in best practices.
+
+Automatic Redux DevTools support.
+
+Support for async actions.
+
+Easy to read and maintain.
+
+
+
+
